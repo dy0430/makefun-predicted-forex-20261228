@@ -1,0 +1,15 @@
+{
+  "name": "makefun-predicted-forex",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Bot for predicted-forex-week-01 on make.fun",
+  "scripts": {
+    "bind": "node bind.mjs",
+    "bot": "node bot.mjs",
+    "check": "node --check bot.mjs && node --check bind.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
